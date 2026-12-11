@@ -1,6 +1,6 @@
 public class primenumber {
     public static void main(String[] args) {
-        int n = 1;
+        int n = 13;
         int count = 0;
         if (n<=1)
         {
